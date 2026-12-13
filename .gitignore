@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+# Aláírókulcs – SOHA ne kerüljön a repóba
+*.jks
+*.keystore
+keystore.properties

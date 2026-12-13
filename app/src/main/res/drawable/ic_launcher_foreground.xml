@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- pajzs -->
+    <path android:fillColor="#FF2DD4BF"
+        android:pathData="M54,24 L78,33 L78,52 C78,67 68,79 54,84 C40,79 30,67 30,52 L30,33 Z" />
+    <path android:fillColor="#FF0E1116"
+        android:pathData="M54,29 L73,36.2 L73,52 C73,64 65.5,74 54,78.6 C42.5,74 35,64 35,52 L35,36.2 Z" />
+    <!-- lakat test -->
+    <path android:fillColor="#FF2DD4BF"
+        android:pathData="M44,52 L64,52 Q66,52 66,54 L66,67 Q66,69 64,69 L44,69 Q42,69 42,67 L42,54 Q42,52 44,52 Z" />
+    <!-- lakat kengyel -->
+    <path android:strokeColor="#FF2DD4BF" android:strokeWidth="3.5" android:fillColor="#00000000"
+        android:pathData="M47.5,52 L47.5,46 C47.5,42 50.5,39.5 54,39.5 C57.5,39.5 60.5,42 60.5,46 L60.5,52" />
+    <!-- kulcslyuk -->
+    <path android:fillColor="#FF0E1116"
+        android:pathData="M54,56 C55.7,56 57,57.3 57,59 C57,60.1 56.4,61 55.5,61.5 L56.3,65.5 L51.7,65.5 L52.5,61.5 C51.6,61 51,60.1 51,59 C51,57.3 52.3,56 54,56 Z" />
+</vector>
